@@ -136,3 +136,9 @@ The exit code is non-zero if anything fails.
 - SCAN and C-SCAN start by moving toward higher cylinders. C-SCAN's return jump from the last cylinder to cylinder 0 is counted in the total.
 - The project is a simulation. It does not change the real operating system.
 - Demo Banker's requests are fixed in `src/deadlock.py`; the menu also accepts custom requests (checked against the starting state).
+
+Screenshots- <img width="1440" height="900" alt="Screenshot 2026-11-27 at 2 59 32 PM" src="https://github.com/user-attachments/assets/4efaef21-da3c-468a-8d2a-0d1377a393c4" />
+<img width="1440" height="900" alt="Screenshot 2026-11-27 at 2 59 37 PM" src="https://github.com/user-attachments/assets/39da1dbb-4bd4-4e9b-a86a-f92307d9aae6" />
+<img width="1440" height="900" alt="Screenshot 2026-11-27 at 2 59 38 PM" src="https://github.com/user-attachments/assets/59bb3f86-3769-4b9e-90d8-ca1fab09455e" />
+<img width="1440" height="900" alt="Screenshot 2026-11-27 at 2 59 48 PM" src="https://github.com/user-attachments/assets/ee61ae2f-6db0-4d85-8ea6-23fcd6114549" />
+<img width="1440" height="900" alt="Screenshot 2026-11-27 at 2 59 49 PM" src="https://github.com/user-attachments/assets/288db7b2-120f-4854-bd05-b1315046581b" />
